@@ -1,13 +1,90 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+*{
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
 }
-
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.container{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-direction: column;
+     min-height: 100vh;
+     color: #fff;
+     background: #3E3E3D;
+}
+.todos{
+     width: 50%;
+     height: 60vh;
+     padding: .5rem;
+     overflow: hidden;
+     border-radius: .6rem;
+     background: #333;
+}
+.todo{
+     margin: 0.5rem;
+     border-radius: .6rem;
+     display: flex;
+     justify-content: space-between;
+     text-align: center;
+     padding: .5rem;
+     background: black;   
+}
+.todo:hover{
+     background: #222;
+}
+.todo p{
+     opacity: .6;
+}
+.btn{
+     background: transparent;
+     color: red;
+     cursor: pointer;
+     border: none;
+     align-items: center;
+     justify-content: center;
+}
+.trash{
+     font-size: 1.2rem;
+     margin-top: 50%;
+}
+.form{
+     width: 50vw;
+     padding: .5rem;
+     border-radius: .6rem;
+     background: #333;; 
+     margin-bottom: .3rem;   
+}
+.form-control{
+     margin: 1rem 0;
+     display: flex;
+}
+.form-control label{
+     flex-basis: 20%;
+}
+.form-control input{
+     flex-basis: 80%;
+     border: none;
+     border-radius: .6rem;
+     padding: .2rem;
+}
+.form-control textarea{
+     flex-basis: 80%;
+     border: none; 
+     resize: none;
+     border-radius: .6rem;
+     padding: .2rem;
+}
+.form_button{
+     width: 50%;
+     display: block;
+     border: none;
+     border-radius: .6rem;
+     cursor: pointer;
+     margin: 0 auto;
+     padding: .2rem;
+     background: lime;
+}
+.form_button:hover{
+     background-color: blue;
+     color: #fff;
 }
